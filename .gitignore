@@ -1,0 +1,33 @@
+# Node.js
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Google Cloud credentials
+serviceAccountKey.json
+*firebase-adminsdk*.json
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# Android signing
+*.jks
+*.keystore
+key.properties
+
+# IDE
+.vscode/
+.idea/
+
+# Release files
+*.apk
+*.ipa
+
+# Logs
+*.log
