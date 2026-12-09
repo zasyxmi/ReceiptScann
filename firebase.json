@@ -1,0 +1,24 @@
+{
+  "hosting": {
+    "site": "receiptscan-13a34",
+    "public": "admin-web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "**/*.md",
+      "**/test-*.mjs"
+    ],
+    "headers": [
+      {
+        "source": "/js/config.js",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ]
+  }
+}

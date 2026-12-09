@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReceiptScan Admin</title><link rel="stylesheet" href="./css/style.css"></head><body><div class="admin-layout">
+<aside class="sidebar"><h2>▤ ReceiptScan</h2><p>ADMINISTRATION</p><nav aria-label="Admin navigation">
+<button data-section="overview" aria-current="page">Dashboard</button><button data-section="users">Users</button><button id="logout">Logout</button></nav></aside>
+<main class="workspace"><header><h1 id="page-title">Dashboard</h1><p>Administrator: <strong id="admin-name">—</strong></p></header>
+<p id="auth-message" role="status" aria-live="polite">Verifying administrator access...</p><button id="retry-auth" hidden>Retry authorization</button>
+<div id="protected" hidden><section id="overview"><div class="section-heading"><h2>System statistics</h2><button id="refresh-stats" class="secondary">Refresh statistics</button></div>
+<p class="muted">User counts exclude administrators. Total receipts includes all accounts.</p><div class="stats-grid">
+<article class="card stat"><span aria-hidden="true">♙</span><h3>Total Users</h3><strong data-stat="totalUsers">—</strong></article>
+<article class="card stat"><span aria-hidden="true">✓</span><h3>Active Users</h3><strong data-stat="activeUsers">—</strong></article>
+<article class="card stat"><span aria-hidden="true">⊘</span><h3>Inactive Users</h3><strong data-stat="inactiveUsers">—</strong></article>
+<article class="card stat"><span aria-hidden="true">▤</span><h3>Total Receipts</h3><strong data-stat="totalReceipts">—</strong></article>
+</div><p id="stats-message" role="status" aria-live="polite"></p><div class="card"><h2>Account administration</h2><p>Manage access to protected ReceiptScan features.</p><button data-section="users">Manage users</button></div></section>
+<section id="users" hidden><div class="section-heading"><h2>User Management</h2><button id="refresh-users" class="secondary">Refresh users</button></div>
+<div class="card"><div class="filters"><div><label for="search">Search name or email</label><div class="search-row"><input id="search" type="search" maxlength="150" placeholder="Search name or email..."><button id="clear-search" class="secondary">Clear</button></div></div>
+<div><label for="status-filter">Status on this page</label><select id="status-filter"><option value="">All Statuses</option><option value="active">Active</option><option value="inactive">Inactive</option></select></div></div>
+<p class="notice">Search applies within each page of up to 50 accounts. Status filters apply only to this loaded page. Use Next page to continue searching.</p>
+<p id="users-message" role="status" aria-live="polite"></p><p id="operation-message" role="status" aria-live="polite"></p><p id="result-count"></p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="User accounts"><table><caption class="sr-only">Registered user accounts</caption><thead><tr><th scope="col">Full Name</th><th scope="col">Email Address</th><th scope="col">Role</th><th scope="col">Status</th><th scope="col">Registration Date</th><th scope="col">Actions</th></tr></thead><tbody id="user-rows"></tbody></table></div>
+<div class="pagination"><button id="previous-page" class="secondary" disabled>Previous page</button><span id="page-number">Page 1</span><button id="next-page" class="secondary" disabled>Next page</button></div></div></section></div>
+<footer>ReceiptScan · Basic Administration Portal</footer></main></div>
+<dialog id="status-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description"><h2 id="dialog-title"></h2><p id="dialog-account"></p><p id="dialog-description"></p><div class="dialog-actions"><button id="cancel-status" class="secondary" autofocus>Cancel</button><button id="confirm-status">Confirm</button></div></dialog>
+<script type="module" src="./js/dashboard.js"></script></body></html>

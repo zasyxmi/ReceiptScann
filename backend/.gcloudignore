@@ -1,0 +1,17 @@
+# Upload only the runtime source and dependency manifests.
+**
+!/package.json
+!/package-lock.json
+!/server.js
+!/config/
+!/controllers/
+!/middleware/
+!/routes/
+!/services/
+!/utils/
+!/config/*.js
+!/controllers/*.js
+!/middleware/*.js
+!/routes/*.js
+!/services/*.js
+!/utils/*.js

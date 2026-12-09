@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "269411945269",
+    "project_id": "receiptscan-13a34",
+    "storage_bucket": "receiptscan-13a34.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:269411945269:android:f2aead05e2e4c56c7c1a7c",
+        "android_client_info": {
+          "package_name": "com.receiptscan.mobile_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "269411945269-oi7941n5are2techsmc690hi1g6nujoe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.receiptscan.mobile_app",
+            "certificate_hash": "2b6b37304ec36d3edd562b8c3ebcfa63d711dbe8"
+          }
+        },
+        {
+          "client_id": "269411945269-ol4t1sg5fmji9h00ql4opjj91ik7gonl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEBO2-0lEFkJ4Hazffv4OHtmbMhjpM1Io"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "269411945269-ol4t1sg5fmji9h00ql4opjj91ik7gonl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "269411945269-mukuaeu76842nrb0hg9nnqbodg1i2jda.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.receiptscan.mobileApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
