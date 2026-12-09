@@ -52,10 +52,10 @@ Explore the core features of ReceiptScann through its mobile application interfa
   </tr>
   <tr>
     <td align="center">
-      <img src="screenshots/dashboard.PNG" width="250" alt="Home Dashboard">
+      <img src="screenshots/dashboard.png" width="250" alt="Home Dashboard">
     </td>
     <td align="center">
-      <img src="screenshots/scanner.PNG" width="250" alt="Smart Receipt Scanner">
+      <img src="screenshots/scanner.png" width="250" alt="Smart Receipt Scanner">
     </td>
   </tr>
   <tr>
@@ -73,10 +73,10 @@ Explore the core features of ReceiptScann through its mobile application interfa
   </tr>
   <tr>
     <td align="center">
-      <img src="screenshots/receipt.PNG" width="250" alt="Receipt Details">
+      <img src="screenshots/receipt.png" width="250" alt="Receipt Details">
     </td>
     <td align="center">
-      <img src="screenshots/analytics.PNG" width="250" alt="Expense Analytics">
+      <img src="screenshots/analytics.png" width="250" alt="Expense Analytics">
     </td>
   </tr>
   <tr>
