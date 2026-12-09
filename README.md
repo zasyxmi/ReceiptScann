@@ -41,71 +41,51 @@ Users can also record expenses manually, organize receipt history and visualize 
 
 ### Authentication
 
-<table>
-  <tr>
-    <th width="33%">Login</th>
-    <th width="33%">Registration</th>
-    <th width="33%">Email Verification</th>
-  </tr>
-  <tr>
-    <td align="center"><em>Screenshot to be added</em><!-- <img src="screenshots/mobile/01_login.png" width="230" alt="Login screen" /> --></td>
-    <td align="center"><em>Screenshot to be added</em><!-- <img src="screenshots/mobile/02_register.png" width="230" alt="Registration screen" /> --></td>
-    <td align="center"><em>Screenshot to be added</em><!-- <img src="screenshots/mobile/03_email_verification.png" width="230" alt="Email verification screen" /> --></td>
-  </tr>
-</table>
+## Application Screenshots
 
-### Dashboard and Analytics
+Explore the core features of ReceiptScann through its mobile application interface.
 
 <table>
   <tr>
-    <th width="33%">Home Dashboard</th>
-    <th width="33%">Expense Analytics</th>
-    <th width="33%">User Profile</th>
+    <th>Home Dashboard</th>
+    <th>Smart Receipt Scanner</th>
   </tr>
   <tr>
-    <td align="center"><em>Screenshot to be added</em><!-- <img src="screenshots/mobile/04_home_dashboard.png" width="230" alt="Home dashboard" /> --></td>
-    <td align="center"><em>Screenshot to be added</em><!-- <img src="screenshots/mobile/05_analytics.png" width="230" alt="Expense analytics" /> --></td>
-    <td align="center"><em>Screenshot to be added</em><!-- <img src="screenshots/mobile/06_profile.png" width="230" alt="User profile" /> --></td>
+    <td align="center">
+      <img src="screenshots/dashboard.PNG" width="250" alt="Home Dashboard">
+    </td>
+    <td align="center">
+      <img src="screenshots/scanner.PNG" width="250" alt="Smart Receipt Scanner">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">Overview of personal expenses and quick actions</td>
+    <td align="center">Automatic receipt scanning and OCR extraction</td>
   </tr>
 </table>
 
-### Receipt Scanning and OCR
+<br>
 
 <table>
   <tr>
-    <th width="33%">Receipt Scanner</th>
-    <th width="33%">Image Preview</th>
-    <th width="33%">OCR Review</th>
+    <th>Receipt Details</th>
+    <th>Expense Analytics</th>
   </tr>
   <tr>
-    <td align="center"><em>Screenshot to be added</em><!-- <img src="screenshots/mobile/07_scan_receipt.png" width="230" alt="Receipt scanner" /> --></td>
-    <td align="center"><em>Screenshot to be added</em><!-- <img src="screenshots/mobile/08_image_preview.png" width="230" alt="Receipt image preview" /> --></td>
-    <td align="center"><em>Screenshot to be added</em><!-- <img src="screenshots/mobile/09_ocr_review.png" width="230" alt="OCR review form" /> --></td>
+    <td align="center">
+      <img src="screenshots/receipt.PNG" width="250" alt="Receipt Details">
+    </td>
+    <td align="center">
+      <img src="screenshots/analytics.PNG" width="250" alt="Expense Analytics">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">Detailed view of saved receipt information</td>
+    <td align="center">Visual insights into spending patterns</td>
   </tr>
 </table>
 
-### Receipt Management
-
-<table>
-  <tr>
-    <th width="33%">Manual Entry</th>
-    <th width="33%">Receipt History</th>
-    <th width="33%">Receipt Details</th>
-  </tr>
-  <tr>
-    <td align="center"><em>Screenshot to be added</em><!-- <img src="screenshots/mobile/10_manual_entry.png" width="230" alt="Manual receipt entry" /> --></td>
-    <td align="center"><em>Screenshot to be added</em><!-- <img src="screenshots/mobile/11_receipt_history.png" width="230" alt="Receipt history" /> --></td>
-    <td align="center"><em>Screenshot to be added</em><!-- <img src="screenshots/mobile/12_receipt_details.png" width="230" alt="Receipt details" /> --></td>
-  </tr>
-</table>
-
-### Web Administrator Portal
-
-| Administrator Login | Administrator Dashboard |
-| :---: | :---: |
-| *Screenshot to be added* <!-- <img src="screenshots/admin/01_admin_login.png" width="450" alt="Administrator login" /> --> | *Screenshot to be added* <!-- <img src="screenshots/admin/02_admin_dashboard.png" width="450" alt="Administrator dashboard" /> --> |
-
-> Use demonstration accounts and sample receipts when capturing screenshots. Do not expose personal information.
+---
 
 ## How It Works
 
