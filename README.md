@@ -257,8 +257,7 @@ The address `10.0.2.2` is for an Android emulator. This configuration still uses
 
 The portal provides system-wide user and receipt counts, user search, status filtering and account activation or deactivation. Access is restricted to verified, active administrator accounts. There is no public administrator registration.
 
-The portal is hosted separately from the mobile app and may be disabled without stopping the mobile API. For local web development, refer to [admin-web/README.md](admin-web/README.md).
-
+The portal is hosted separately from the mobile app and may be disabled without stopping the mobile API.
 ## Current Release
 
 | Item | Details |
